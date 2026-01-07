@@ -1,3 +1,4 @@
+import 'package:e_commerce_application/core/config/theme/app_theme.dart';
 import 'package:e_commerce_application/presentation/splash/bloc/splash_cubit.dart';
 import 'package:e_commerce_application/presentation/splash/pages/splash.dart';
 import 'package:flutter/material.dart';
@@ -17,7 +18,8 @@ class MyApp extends StatelessWidget {
       create: (context) => SplashCubit()..appStarted(),
       child: MaterialApp(
         title: 'Flutter Demo',
-        theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
+        debugShowCheckedModeBanner: false,
+        theme: AppTheme.appTheme,
         home: const Splash(),
       ),
     );

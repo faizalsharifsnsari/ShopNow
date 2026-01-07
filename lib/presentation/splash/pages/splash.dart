@@ -1,5 +1,6 @@
 import 'package:e_commerce_application/core/config/assets/app_vectors.dart';
-import 'package:e_commerce_application/presentation/auth/signin.dart';
+import 'package:e_commerce_application/core/config/theme/app_colour.dart';
+import 'package:e_commerce_application/presentation/auth/Pages/signin.dart';
 import 'package:e_commerce_application/presentation/splash/bloc/splash_cubit.dart';
 import 'package:e_commerce_application/presentation/splash/bloc/splash_state.dart';
 import 'package:flutter/material.dart';
@@ -21,7 +22,7 @@ class Splash extends StatelessWidget {
         }
       },
       child: Scaffold(
-        backgroundColor: Colors.purpleAccent,
+        backgroundColor: AppColour.primary,
         body: Center(child: SvgPicture.asset(AppVectors.appLogo)),
       ),
     );
